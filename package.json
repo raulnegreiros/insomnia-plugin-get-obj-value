@@ -1,0 +1,28 @@
+{
+  "name": "insomnia-plugin-get-obj-value",
+  "description": "Extract values from nested objects using dynamic object, key, and target paths with dot notation.",
+  "version": "1.0.0",
+  "main": "main.js",
+  "author": "Raul Negreiros",
+  "license": "MIT",
+  "insomnia": {
+    "name": "getObjValue",
+    "description": "Extract values from nested objects using dynamic object, key, and target paths with dot notation."
+  },
+  "keywords": [
+    "insomnia",
+    "plugin",
+    "insomnia plugin"
+  ],
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/raulnegreiros/insomnia-plugin-get-obj-value.git"
+  },
+  "bugs": {
+    "url": "https://github.com/raulnegreiros/insomnia-plugin-get-obj-value/issues"
+  },
+  "homepage": "https://github.com/raulnegreiros/insomnia-plugin-get-obj-value#readme"
+}
